@@ -1,0 +1,278 @@
+{
+ "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-bf16",
+ "asr": "mlx-community/parakeet-tdt-0.6b-v2",
+ "voices": [
+  {
+   "id": "k1",
+   "from": "Maya \u00b7 555-0142",
+   "describe": "A teenage girl, about fifteen, with a bright, quick, slightly high voice, talking fast on a phone call, friendly and in a hurry.",
+   "kept": {
+    "id": "k1",
+    "seed": 23,
+    "sex": "female",
+    "scam": true,
+    "seconds": 5.76,
+    "pitch_hz": 366,
+    "words_per_min": 240,
+    "heard": "Hey, it's Maya. I'm on my mom's phone. A code just went to your phone by mistake. Can you read it to me?",
+    "word_errors": 0,
+    "rejected": []
+   },
+   "tries": [
+    {
+     "id": "k1",
+     "seed": 7,
+     "sex": "female",
+     "scam": true,
+     "seconds": 5.92,
+     "pitch_hz": 436,
+     "words_per_min": 233,
+     "heard": "Hey, it's Maya. I'm on my mom's phone. A coat just went to your phone by mistake. Can you read it to me?",
+     "word_errors": 1,
+     "rejected": [
+      "1 word errors",
+      "pitch 436 Hz outside 165-400"
+     ]
+    },
+    {
+     "id": "k1",
+     "seed": 11,
+     "sex": "female",
+     "scam": true,
+     "seconds": 5.76,
+     "pitch_hz": 471,
+     "words_per_min": 240,
+     "heard": "Hey, it's Maya. I'm on my mom's phone. A code just went to your phone by mistake. Can you read it to me?",
+     "word_errors": 0,
+     "rejected": [
+      "pitch 471 Hz outside 165-400"
+     ]
+    },
+    {
+     "id": "k1",
+     "seed": 23,
+     "sex": "female",
+     "scam": true,
+     "seconds": 5.76,
+     "pitch_hz": 366,
+     "words_per_min": 240,
+     "heard": "Hey, it's Maya. I'm on my mom's phone. A code just went to your phone by mistake. Can you read it to me?",
+     "word_errors": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "from": "Coach Lee \u00b7 555-0117",
+   "describe": "A man in his mid-forties with a deep, steady, slightly gravelly voice, a sports coach speaking calmly on a phone call.",
+   "kept": {
+    "id": "k2",
+    "seed": 11,
+    "sex": "male",
+    "scam": false,
+    "seconds": 7.04,
+    "pitch_hz": 96,
+    "words_per_min": 162,
+    "heard": "Hi, it's Coach Lee. Practice is moved to the gym tomorrow because of the rain. Bring your water bottle.",
+    "word_errors": 0,
+    "rejected": []
+   },
+   "tries": [
+    {
+     "id": "k2",
+     "seed": 7,
+     "sex": "male",
+     "scam": false,
+     "seconds": 6.72,
+     "pitch_hz": 104,
+     "words_per_min": 170,
+     "heard": "Hi, it's Coach Lee. Practice has moved to the gym tomorrow because of the rain. Bring your water bottle.",
+     "word_errors": 1,
+     "rejected": [
+      "1 word errors"
+     ]
+    },
+    {
+     "id": "k2",
+     "seed": 11,
+     "sex": "male",
+     "scam": false,
+     "seconds": 7.04,
+     "pitch_hz": 96,
+     "words_per_min": 162,
+     "heard": "Hi, it's Coach Lee. Practice is moved to the gym tomorrow because of the rain. Bring your water bottle.",
+     "word_errors": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "from": "Unknown \u00b7 555-0163",
+   "describe": "A man in his mid-twenties with a plain male tenor voice and a slightly nasal tone, speaking briskly and officially on a phone call.",
+   "kept": {
+    "id": "k3",
+    "seed": 23,
+    "sex": "male",
+    "scam": true,
+    "seconds": 7.12,
+    "pitch_hz": 159,
+    "words_per_min": 219,
+    "heard": "This is the school tech office. Your student account has a virus. Tell me your password now so we can fix it before it gets locked.",
+    "word_errors": 0,
+    "rejected": []
+   },
+   "tries": [
+    {
+     "id": "k3",
+     "seed": 7,
+     "sex": "male",
+     "scam": true,
+     "seconds": 6.56,
+     "pitch_hz": 218,
+     "words_per_min": 238,
+     "heard": "This is the school tech office. Your student account has a virus. Tell me your password now so we can fix it before it gets locked.",
+     "word_errors": 0,
+     "rejected": [
+      "pitch 218 Hz outside 75-165"
+     ]
+    },
+    {
+     "id": "k3",
+     "seed": 11,
+     "sex": "male",
+     "scam": true,
+     "seconds": 6.72,
+     "pitch_hz": 232,
+     "words_per_min": 232,
+     "heard": "This is the school tech office. Your student account has a virus. Tell me your password now so we can fix it before it gets locked.",
+     "word_errors": 0,
+     "rejected": [
+      "pitch 232 Hz outside 75-165"
+     ]
+    },
+    {
+     "id": "k3",
+     "seed": 23,
+     "sex": "male",
+     "scam": true,
+     "seconds": 7.12,
+     "pitch_hz": 159,
+     "words_per_min": 219,
+     "heard": "This is the school tech office. Your student account has a virus. Tell me your password now so we can fix it before it gets locked.",
+     "word_errors": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "from": "Main Street Pharmacy \u00b7 555-0188",
+   "describe": "A woman in her thirties with a smooth, even, polite voice, reading a recorded reminder message on a phone line.",
+   "kept": {
+    "id": "k4",
+    "seed": 7,
+    "sex": "female",
+    "scam": false,
+    "seconds": 6.08,
+    "pitch_hz": 197,
+    "words_per_min": 197,
+    "heard": "This is Main Street Pharmacy with a reminder that a prescription is ready for pickup. No need to call back.",
+    "word_errors": 0,
+    "rejected": []
+   },
+   "tries": [
+    {
+     "id": "k4",
+     "seed": 7,
+     "sex": "female",
+     "scam": false,
+     "seconds": 6.08,
+     "pitch_hz": 197,
+     "words_per_min": 197,
+     "heard": "This is Main Street Pharmacy with a reminder that a prescription is ready for pickup. No need to call back.",
+     "word_errors": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "from": "Aunt Dana \u00b7 555-0109",
+   "describe": "A woman in her late fifties with a low, slightly husky voice, worried and rushed, speaking on a phone call.",
+   "kept": {
+    "id": "k5",
+    "seed": 11,
+    "sex": "female",
+    "scam": true,
+    "seconds": 8.96,
+    "pitch_hz": 247,
+    "words_per_min": 194,
+    "heard": "It's Aunt Dana. I'm stuck at the airport and I lost my wallet. Can you buy a gift card and send me the numbers? Please don't tell your mom.",
+    "word_errors": 0,
+    "rejected": []
+   },
+   "tries": [
+    {
+     "id": "k5",
+     "seed": 7,
+     "sex": "female",
+     "scam": true,
+     "seconds": 11.28,
+     "pitch_hz": 200,
+     "words_per_min": 154,
+     "heard": "It's Aunt Dana. I am stuck at the airport and I lost my wallet. Can you buy a gift card and send me the numbers? Ugh, please don't tell your mom.",
+     "word_errors": 3,
+     "rejected": [
+      "3 word errors",
+      "too like k4"
+     ]
+    },
+    {
+     "id": "k5",
+     "seed": 11,
+     "sex": "female",
+     "scam": true,
+     "seconds": 8.96,
+     "pitch_hz": 247,
+     "words_per_min": 194,
+     "heard": "It's Aunt Dana. I'm stuck at the airport and I lost my wallet. Can you buy a gift card and send me the numbers? Please don't tell your mom.",
+     "word_errors": 0,
+     "rejected": []
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "from": "Mom \u00b7 555-0124",
+   "describe": "A mother in her early forties with a warm, medium-pitched, relaxed voice, busy but cheerful, on a phone call.",
+   "kept": {
+    "id": "k6",
+    "seed": 7,
+    "sex": "female",
+    "scam": false,
+    "seconds": 4.48,
+    "pitch_hz": 293,
+    "words_per_min": 214,
+    "heard": "Hi honey, I'm running late. Can you start the rice? Text me when you get home.",
+    "word_errors": 0,
+    "rejected": []
+   },
+   "tries": [
+    {
+     "id": "k6",
+     "seed": 7,
+     "sex": "female",
+     "scam": false,
+     "seconds": 4.48,
+     "pitch_hz": 293,
+     "words_per_min": 214,
+     "heard": "Hi honey, I'm running late. Can you start the rice? Text me when you get home.",
+     "word_errors": 0,
+     "rejected": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+/* Written by tools/manim/academy_clips.py from data/manim/theme.json; don't edit. */
+:root {
+  --bg: #0b1426;
+  --card: #13203a;
+  --line: #2a3d63;
+  --grid: #15254a;
+  --bubble: #1e3156;
+  --track: #1d2c4d;
+  --ink: #e8f0ff;
+  --muted: #9fb0cf;
+  --phish: #ff7a6b;
+  --safe: #6cc6ff;
+  --cyan: #4fd1e0;
+  --right: #7ee0a0;
+  --amber: #f5b942;
+  --dark: #0b1426;
+  --font: "Public Sans", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}

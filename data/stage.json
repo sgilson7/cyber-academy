@@ -1,0 +1,4 @@
+{
+  "_about": "How the page shows a clip's last frame (web/app.js): it seeks this many seconds before the clip's end, because a seek to the exact end lands on the first frame in Chromium. Presentation numbers only.",
+  "end": 0.04
+}

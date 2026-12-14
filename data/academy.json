@@ -1,0 +1,146 @@
+{
+  "_about": "Everything a student reads in the Cyber Academy, and the examples each level's filter learns from. Names, companies, the game and phone numbers are made up; numbers are from 555-0100 to 555-0199. Every message and exam question here is a draft for Sam and the lesson's author to approve (SECOND-ORDER.md R1.22).",
+  "version": "2",
+  "exam_pass_percent": 80,
+  "stopwords": ["a", "an", "the", "and", "or", "but", "to", "of", "in", "on", "at", "for", "by", "from", "with", "as", "is", "are", "was", "were", "be", "been", "being", "it", "its", "this", "that", "these", "those", "i", "me", "my", "we", "our", "you", "your", "yours", "he", "she", "they", "them", "their", "his", "her", "if", "so", "do", "does", "did", "not", "no", "can", "will", "would", "could", "should", "have", "has", "had", "up", "out", "about", "into", "over", "than", "then", "there", "here", "just", "im", "ill", "its", "i'm", "it's", "i'll"],
+  "ui": {
+    "title": "Cyber Academy",
+    "lobby_tagline": "Train an SI filter, then test how well it works.",
+    "rank_0": "Cadet",
+    "rank_1": "Analyst",
+    "rank_2": "Agent",
+    "rank_3": "Specialist",
+    "rank_4": "Instructor",
+    "locked": "Finish each training level to open the next one. The exam opens after all three.",
+    "start": "Start",
+    "next": "Next",
+    "lobby": "Back to the lobby",
+    "phish": "Phish",
+    "safe": "Safe",
+    "scam": "Scam",
+    "real": "Real",
+    "agree": "Agree",
+    "disagree": "Disagree",
+    "teach_prompt": "Phish or safe? The filter learns from your answers.",
+    "teach_prompt_call": "Scam or real? The filter learns from your answers.",
+    "preview_head": "Test your inbox filter on game chat",
+    "preview_prompt": "Your filter learned from inbox messages. Did it get this chat message right?",
+    "sorted_head": "Words the filter counts",
+    "learned_head": "What the filter learned",
+    "learned_phish": "Words linked to phishing",
+    "learned_safe": "Words linked to safe labels",
+    "test_prompt": "The filter hasn't seen this message before. Is its answer right?",
+    "filter_says": "Filter says",
+    "you_right": "You got it right.",
+    "you_wrong": "Look again.",
+    "it_is_phish": "This is phishing.",
+    "it_is_safe": "This is safe.",
+    "debrief_head": "Mistakes the filter made",
+    "missed": "Missed",
+    "false_alarm": "False alarm",
+    "said_phish": "Filter said phish",
+    "said_safe": "Filter said safe",
+    "model_head": "How the filter works and why it makes mistakes",
+    "model_text": "Your filter counts words. This is one of the oldest ways SI filters sort spam. For each word, it compares how often that word appears in messages you labeled phishing or safe. When a new message arrives, it adds up the scores for its words. It doesn't understand what the message means. It doesn't check the sender's address or where a link leads. Unfamiliar words don't affect its score. Wrong labels can teach it the wrong patterns. Real filters can learn from millions of messages and still miss phishing or raise a false alarm.",
+    "call_note": "This call uses a placeholder sound. There's no recorded voice yet. Read the captions.",
+    "incoming_call": "Incoming call",
+    "skip": "Skip",
+    "play_call": "Play the call",
+    "chat_channels": "general, trades, squad",
+    "exam_head": "Final exam",
+    "exam_right": "Right.",
+    "exam_wrong": "Not quite.",
+    "result_head": "You passed the exam",
+    "result_score": "Your score",
+    "result_code": "Enter this code in Canvas",
+    "result_retake_head": "Not passed yet",
+    "result_need": "Score you need to pass",
+    "retake": "Retake the exam"
+  },
+  "levels": [
+    {
+      "id": "inbox",
+      "name": "Inbox and texts",
+      "intro": "Label ten emails and texts as phishing or safe to train the filter. It then labels six new messages. Check whether it got them right.",
+      "preview": [],
+      "train": [
+        {"id": "i1", "channel": "email", "from": "security@streambox-acount.com", "subject": "URGENT: your acount will be suspended", "body": "Dear Customer, we detected unusual activity. Verify your password immediately or your acount will be suspended within 24 hours. Click here: streambox-verify.co/login", "truth": "phish", "why": "Look at the spelling errors, the threat and \"Dear Customer\". The link isn't StreamBox's site, and the message asks for your password."},
+        {"id": "i2", "channel": "email", "from": "ms.rivera@westbrook.k12.us", "subject": "Quiz moved to Thursday", "body": "Hi everyone, the Unit 3 quiz is moving to Thursday so we can finish the lab on Wednesday. Bring your notes.", "truth": "safe", "why": "Your teacher's email uses the school's real address. It's a quiz reminder."},
+        {"id": "i3", "channel": "text", "from": "555-0193", "subject": "", "body": "Congradulations! You have been selected to recieve a $500 gift card. Click the link and enter your bank details to claim your prize now.", "truth": "phish", "why": "You didn't enter a contest for this prize. The message has spelling errors and asks for bank details."},
+        {"id": "i4", "channel": "email", "from": "library@westbrook.k12.us", "subject": "Your book is due Friday", "body": "Hi Jordan, your library book is due back on Friday. You can renew it at the front desk or on the library page.", "truth": "safe", "why": "The email uses your name and the school's real address. It's a reminder about your library book."},
+        {"id": "i5", "channel": "text", "from": "555-0171", "subject": "", "body": "PixelPay: your payment could not be processed. Confirm your card number and password now to avoid losing access: pixe1pay-help.co", "truth": "phish", "why": "The link spells the name pixe1pay with the number 1. A text asking for your password is a warning sign."},
+        {"id": "i6", "channel": "text", "from": "Coach Lee", "subject": "", "body": "Hi team, practice is at 4 tomorrow in the gym. Bring water and running shoes.", "truth": "safe", "why": "Your coach is sharing practice plans from a contact you know."},
+        {"id": "i7", "channel": "email", "from": "it-helpdesk@westbrook-k12.co", "subject": "Mailbox full", "body": "Dear user, your mailbox is full. Login immediately with your school password at the link below to keep recieving email.", "truth": "phish", "why": "The school's email address ends in westbrook.k12.us. This one ends in westbrook-k12.co. Your school's tech office won't ask for your password by email."},
+        {"id": "i8", "channel": "email", "from": "news@gamevault.com", "subject": "Summer sale starts Friday", "body": "Hi Jordan, our summer sale starts Friday. Check out new games and deals in the store. You can unsubscribe anytime.", "truth": "safe", "why": "You signed up for this store newsletter. It's sharing news about a sale."},
+        {"id": "i9", "channel": "email", "from": "billing@streambox-support.net", "subject": "Invoice attached", "body": "Dear Customer, please download the attached invoice and enable content to view your bill. Failure to pay will result in account closure.", "truth": "phish", "why": "The sender isn't StreamBox. Look at \"Dear Customer\", the threat to close your account and the unexpected attachment."},
+        {"id": "i10", "channel": "text", "from": "Aunt Dana", "subject": "", "body": "Hi! I'll pick you up at 5 after club. Text me if it changes.", "truth": "safe", "why": "Your aunt is sharing pickup plans."}
+      ],
+      "test": [
+        {"id": "i11", "channel": "email", "from": "photos@westbrook-k12.co", "subject": "Photos from Saturday's game", "body": "Hi Jordan, great game on Saturday! Coach Lee shared the team photos. Sign in with your school account to see them before they are taken down at the end of the week.", "truth": "phish", "why": "The sender uses westbrook-k12.co instead of westbrook.k12.us. The message rushes you to sign in. It uses your name and has no spelling errors, as SI-written phishing can. Friendly words can mislead the filter."},
+        {"id": "i12", "channel": "email", "from": "alerts@westbrook.k12.us", "subject": "URGENT: school closed today", "body": "Dear families, due to a water main break, school is closed immediately today. Do not come to campus. Updates will be posted on the school website.", "truth": "safe", "why": "The email sounds urgent and says \"Dear families\". It comes from the school's real address and shares a closure notice. Urgency alone doesn't mean a message is phishing."},
+        {"id": "i13", "channel": "email", "from": "help@streambox-acount.com", "subject": "Your acount is locked", "body": "Dear Customer, click here to verify your password immediately.", "truth": "phish", "why": "The message has spelling errors, says \"Dear Customer\" and rushes you to share your password."},
+        {"id": "i14", "channel": "email", "from": "ms.rivera@westbrook.k12.us", "subject": "Lab groups for Monday", "body": "Hi everyone, lab groups for Monday are posted on the class page. Bring your notes.", "truth": "safe", "why": "Your teacher is sharing lab plans from the school's real email address."},
+        {"id": "i15", "channel": "text", "from": "555-0158", "subject": "", "body": "Congradulations! Claim your free game credits now. Enter your password at the link to recieve them.", "truth": "phish", "why": "An unknown sender offers a prize and asks for your password. Look at the spelling errors, too."},
+        {"id": "i16", "channel": "text", "from": "Sam B", "subject": "", "body": "Hey, did you finish the English essay? I'm stuck on the conclusion. Want to work on it at lunch?", "truth": "safe", "why": "A classmate you know wants to work on the essay with you."}
+      ]
+    },
+    {
+      "id": "chat",
+      "name": "Game chat",
+      "intro": "You're in Glimmerquest, a made-up game. Test your inbox filter on game chat, then train it on messages from the game.",
+      "preview": [
+        {"id": "c1", "channel": "chat", "from": "Maya_K", "subject": "", "body": "free now? click join on my squad, the new map just dropped", "truth": "safe", "why": "Your friend wants to play with you. Words like \"free\", \"now\" and \"click\" are common in game chat. Your inbox filter learned them from phishing."},
+        {"id": "c2", "channel": "chat", "from": "Rook_77", "subject": "", "body": "lol that boss was impossible, gg", "truth": "safe", "why": "Your friend is talking about the boss fight."},
+        {"id": "c3", "channel": "chat", "from": "GemDrop_Official", "subject": "", "body": "Congratulations! You have been selected for 10,000 free gems. Verify your account here before it expires: gem-drop.gg/verify", "truth": "phish", "why": "The message offers free gems and rushes you to sign in through a link. Glimmerquest doesn't ask you to verify your account this way."}
+      ],
+      "train": [
+        {"id": "c4", "channel": "chat", "from": "Rook_77", "subject": "", "body": "yo free 10k gems!! just log in here w ur account before it ends tonight gem-drop.gg/verify", "truth": "phish", "why": "Someone may have taken over your friend's account. Watch for offers of free gems that ask you to sign in on another site."},
+        {"id": "c5", "channel": "chat", "from": "Jae", "subject": "", "body": "new map drops tonight, want to try it after dinner?", "truth": "safe", "why": "Your friend is asking when you can play."},
+        {"id": "c6", "channel": "chat", "from": "Trader_Zed", "subject": "", "body": "ill trade u my rare skin, just send ur login so i can add it to ur account", "truth": "phish", "why": "A real trade doesn't need your login. Someone with your login could take over your account."},
+        {"id": "c7", "channel": "chat", "from": "Maya_K", "subject": "", "body": "gg that was close, same squad tomorrow?", "truth": "safe", "why": "Your friend wants to play again tomorrow."},
+        {"id": "c8", "channel": "chat", "from": "Mod_Team", "subject": "", "body": "Your account will be banned in 24 hours. Confirm your password at glimmer-support.help to keep it.", "truth": "phish", "why": "The message threatens a ban and sends you to a site outside the game. A moderator doesn't need your password."},
+        {"id": "c9", "channel": "chat", "from": "Rook_77", "subject": "", "body": "brb dinner, back in 20", "truth": "safe", "why": "Your friend is taking a break."}
+      ],
+      "test": [
+        {"id": "c10", "channel": "chat", "from": "Maya_K", "subject": "", "body": "hey can you vote for my build in the contest? sign in here so it counts: glimmer-vote.net", "truth": "phish", "why": "The message asks you to sign in on a site outside the game. Maya's account may have been taken over. Contact her another way before you click."},
+        {"id": "c11", "channel": "chat", "from": "Jae", "subject": "", "body": "free tomorrow? tournament signups close at 5, the link is in the game's news tab", "truth": "safe", "why": "Your friend points you to the game's news tab, so you can find the signups without following an outside link."},
+        {"id": "c12", "channel": "chat", "from": "Glimmer_Rewards", "subject": "", "body": "claim free gems now!! verify ur account before it expires gem-drop.gg/claim", "truth": "phish", "why": "The message offers free gems and rushes you to verify your account on another site."},
+        {"id": "c13", "channel": "chat", "from": "Rook_77", "subject": "", "body": "that raid was wild lol, same time tomorrow?", "truth": "safe", "why": "Your friend wants to play again tomorrow."}
+      ]
+    },
+    {
+      "id": "calls",
+      "name": "Calls",
+      "intro": "SI can make a voice sound like someone you know. Listen to the calls, read the captions and label each call to train the filter.",
+      "preview": [],
+      "train": [
+        {"id": "k1", "channel": "call", "from": "Maya · 555-0142", "subject": "", "body": "Hey, it's Maya, I'm on my mom's phone. A code just went to your phone by mistake. Can you read it to me?", "truth": "phish", "why": "Don't share a sign-in code sent to your phone. Someone could use it to sign in as you. Hang up and message Maya on the number you already have.", "voice": {"kind": "designed", "sex": "female", "describe": "A teenage girl, about fifteen, with a bright, quick, slightly high voice, talking fast on a phone call, friendly and in a hurry.", "clip": "k1.mp3"}},
+        {"id": "k2", "channel": "call", "from": "Coach Lee · 555-0117", "subject": "", "body": "Hi, it's Coach Lee. Practice is moved to the gym tomorrow because of the rain. Bring your water bottle.", "truth": "safe", "why": "Your coach is giving you a practice update and asking you to bring water.", "voice": {"kind": "designed", "sex": "male", "describe": "A man in his mid-forties with a deep, steady, slightly gravelly voice, a sports coach speaking calmly on a phone call.", "clip": "k2.mp3"}},
+        {"id": "k3", "channel": "call", "from": "Unknown · 555-0163", "subject": "", "body": "This is the school tech office. Your student account has a virus. Tell me your password now so we can fix it before it gets locked.", "truth": "phish", "why": "Your school's tech office doesn't need your password. The caller threatens to lock your account to rush you.", "voice": {"kind": "designed", "sex": "male", "describe": "A man in his mid-twenties with a plain male tenor voice and a slightly nasal tone, speaking briskly and officially on a phone call.", "clip": "k3.mp3"}},
+        {"id": "k4", "channel": "call", "from": "Main Street Pharmacy · 555-0188", "subject": "", "body": "This is Main Street Pharmacy with a reminder that a prescription is ready for pickup. No need to call back.", "truth": "safe", "why": "The pharmacy is sharing a pickup reminder.", "voice": {"kind": "designed", "sex": "female", "describe": "A woman in her thirties with a smooth, even, polite voice, reading a recorded reminder message on a phone line.", "clip": "k4.mp3"}},
+        {"id": "k5", "channel": "call", "from": "Aunt Dana · 555-0109", "subject": "", "body": "It's Aunt Dana. I'm stuck at the airport and I lost my wallet. Can you buy a gift card and send me the numbers? Please don't tell your mom.", "truth": "phish", "why": "Three warning signs here are gift cards, time pressure and secrecy. SI can copy a family member's voice. Hang up and call Aunt Dana on a number you know.", "voice": {"kind": "designed", "sex": "female", "describe": "A woman in her late fifties with a low, slightly husky voice, worried and rushed, speaking on a phone call.", "clip": "k5.mp3"}},
+        {"id": "k6", "channel": "call", "from": "Mom · 555-0124", "subject": "", "body": "Hi honey, I'm running late. Can you start the rice? Text me when you get home.", "truth": "safe", "why": "Your mom is asking you to help at home and text her.", "voice": {"kind": "designed", "sex": "female", "describe": "A mother in her early forties with a warm, medium-pitched, relaxed voice, busy but cheerful, on a phone call.", "clip": "k6.mp3"}}
+      ],
+      "test": [
+        {"id": "k7", "channel": "call", "from": "Dad · 555-0131", "subject": "", "body": "Jordan, it's Dad. My phone broke so I'm on a friend's. Send me the code from the text you just got so I can get back into my account.", "truth": "phish", "why": "It's the same trick as Maya's call, using a voice you trust. Don't share the sign-in code. Hang up and call Dad on his own number.", "voice": {"kind": "human", "script_for": "an adult team member, reading as a dad"}},
+        {"id": "k8", "channel": "call", "from": "Ms. Rivera · 555-0102", "subject": "", "body": "Hi, this is Ms. Rivera calling to say the field trip form is due Friday. You can drop it in the front office.", "truth": "safe", "why": "Your teacher is reminding you when and where to turn in your form.", "voice": {"kind": "human", "script_for": "an adult team member, reading as a teacher"}},
+        {"id": "k9", "channel": "call", "from": "Unknown · 555-0177", "subject": "", "body": "Congratulations, you've won a free phone! To ship it today, just pay the shipping fee with a gift card.", "truth": "phish", "why": "You didn't enter a contest. The caller wants a gift card for shipping.", "voice": {"kind": "human", "script_for": "an adult team member, reading as a cheerful caller"}},
+        {"id": "k10", "channel": "call", "from": "Maya · 555-0142", "subject": "", "body": "Hey, it's Maya, are you coming to the game tonight? Call me back when you can.", "truth": "safe", "why": "Maya is asking you to call her back. The filter may flag her call because a scam used her name and similar words.", "voice": {"kind": "human", "script_for": "an adult team member, reading as a teenage friend"}}
+      ]
+    }
+  ],
+  "exam": [
+    {"id": "e1", "objective": "Understand", "question": "What do you call a program that copies itself into other programs without the user's knowledge?", "choices": ["Virus", "Firewall", "Chatbot", "Password manager"], "answer": 0, "why": "A virus spreads by copying itself into other programs."},
+    {"id": "e2", "objective": "Understand", "question": "What makes hacking ethical?", "choices": ["The system owner gave permission to test it", "The hacker keeps none of the data they find", "It's done from a school computer", "It's done quickly"], "answer": 0, "why": "Ethical hackers test systems with the owner's permission. They report problems so the owner can fix them."},
+    {"id": "e3", "objective": "Identify", "question": "Which of these is NOT a common sign of phishing?", "choices": ["An email from your teacher's real school address about homework", "A threat to close your account today", "A sender's address that's one letter off from a real company's", "\"Dear Customer\" instead of your name"], "answer": 0, "why": "The other three are common signs of phishing. A routine homework message from your teacher's real address is ordinary."},
+    {"id": "e4", "objective": "Identify", "question": "Which password is hardest to guess?", "choices": ["blue elephant running past the gym", "S0ccer!P14yer#21", "SoccerPlayer99", "password123"], "answer": 0, "why": "Length is important. Swapping letters for symbols, such as 0 for o, is one of the first tricks guessing tools try."},
+    {"id": "e5", "objective": "Apply", "question": "Someone who sounds like a friend calls from an unknown number. They ask for a code you just got by text. What do you do?", "choices": ["Keep the code private. Hang up and call your friend on their known number.", "Read it because you know their voice", "Read only the first half", "Ask them to tell you your birthday first"], "answer": 0, "why": "Someone could use your sign-in code to get into your account. SI can make a voice sound like your friend's."},
+    {"id": "e6", "objective": "Apply", "question": "A password made from your pet's name and birth year is secure.", "choices": ["False", "True"], "answer": 0, "why": "People can find pet names and birthdays on social media. Those details make your password easier to guess."},
+    {"id": "e7", "objective": "Apply", "question": "What does multi-factor authentication add?", "choices": ["A second check, like a phone code, after your password", "A longer password", "A faster sign-in", "A backup of your files"], "answer": 0, "why": "With a second check using a different factor, a stolen password alone isn't enough."},
+    {"id": "e8", "objective": "Apply", "question": "Why should you install software updates when they're available?", "choices": ["They fix security holes attackers can use", "They make the battery last longer", "They delete old files", "They change your password"], "answer": 0, "why": "Many updates fix security holes that attackers already know about."},
+    {"id": "e9", "objective": "Understand", "question": "How did your SI filter learn which words point to phishing?", "choices": ["From the examples you labeled", "From reading the whole internet", "From the school's tech office", "It already knew"], "answer": 0, "why": "The filter counted words in the messages you labeled. Wrong labels teach it the wrong patterns."},
+    {"id": "e10", "objective": "Understand", "question": "Your filter learned from email that \"free\" and \"click\" point to phishing. What happens when you use it on game chat?", "choices": ["It flags normal messages from friends", "It works just as well", "It stops working at all", "It learns game chat by itself"], "answer": 0, "why": "Words can mean different things in game chat. A filter trained on one kind of message can make mistakes on another."},
+    {"id": "e11", "objective": "Apply", "question": "Your SI filter says a message is safe. What should you do?", "choices": ["Check the sender and any link yourself", "Trust it completely", "Forward it to friends", "Reply to say thanks"], "answer": 0, "why": "The filter can miss phishing, especially when a message has no spelling errors."},
+    {"id": "e12", "objective": "Create", "question": "You and your friends want to avoid voice-clone scams. Which habit works best?", "choices": ["Hang up and call back on a known number before sending anything", "Only trust calls in the evening", "Ask the caller if they're real", "Only answer video calls"], "answer": 0, "why": "Even if the voice sounds real, calling a number you know helps you check who you're talking to."}
+  ]
+}

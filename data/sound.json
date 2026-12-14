@@ -1,0 +1,13 @@
+{
+  "_about": "The stand-in for a call's voice until a recording or a rendered voice exists (SC-Q25's note): a few tones, read by web/app.js. Presentation numbers only.",
+  "wave": "triangle",
+  "volume": 0.15,
+  "gap": 0.06,
+  "boops": [
+    { "hz": 440, "seconds": 0.12 },
+    { "hz": 330, "seconds": 0.12 },
+    { "hz": 392, "seconds": 0.2 },
+    { "hz": 294, "seconds": 0.12 },
+    { "hz": 349, "seconds": 0.28 }
+  ]
+}

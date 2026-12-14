@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Reference default. connect-src 'self' keeps fetches on this origin;
+       'wasm-unsafe-eval' lets the page compile its own WebAssembly module;
+       form-action 'none' blocks form posts. A meta policy cannot stop data
+       leaving by navigation, so the browser check still watches requests. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Cyber Academy</title>
+  <link rel="stylesheet" href="theme.css?v=a651cf120e36">
+  <link rel="stylesheet" href="style.css?v=a651cf120e36">
+</head>
+<body data-ready="false">
+  <header class="topbar"><span class="badge"><span class="hex" aria-hidden="true"></span><span id="rank"></span></span><button id="skip" class="act" type="button" hidden></button></header>
+  <main>
+    <div id="stage">
+      <video id="clip" muted playsinline preload="auto" aria-hidden="true"></video>
+      <div id="panels" aria-live="polite"></div>
+    </div>
+    <p id="message" role="status"></p>
+  </main>
+  <noscript><p>This page needs JavaScript and WebAssembly.</p></noscript>
+  <script type="module" src="app.js?v=a651cf120e36"></script>
+</body>
+</html>

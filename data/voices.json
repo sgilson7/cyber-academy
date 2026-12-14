@@ -1,0 +1,9 @@
+{
+  "_about": "Rules for tools/voices/render.py (T17, R1.34). Sex and age come from the caller ID (Sam, 2026-12-09). pitch: the median pitch range a take must fall in for its sex, in Hz. apart: how far apart in pitch (a ratio) two voices of the same sex must be to count as different. line: the phone-line filter every call goes through. Not shown to students.",
+  "seeds": [7, 11, 23, 42, 101, 202, 303, 404],
+  "pitch": { "female": [165, 400], "male": [75, 165] },
+  "apart": 1.15,
+  "line": "highpass=f=300,lowpass=f=3400,aresample=8000,aresample=16000,acompressor=threshold=0.1:ratio=3",
+  "rate": 16000,
+  "bitrate": "32k"
+}
